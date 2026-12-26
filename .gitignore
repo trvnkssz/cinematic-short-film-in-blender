@@ -1,0 +1,19 @@
+# installed packages and third-party downloads
+.venv
+vendor
+__pycache__/
+*.pyc
+# generated: frames, sound, video, logs
+/render
+/build
+/logs
+/out
+/audio/*.wav
+/audio/vo/*.wav
+*.tmp.png
+*.blend1
+# never commit
+.env
+.env.*
+*.pem
+*.key
